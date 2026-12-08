@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashfall Derby — Cinder FC vs Frostbite United</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070912;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+  }
+  canvas {
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+    background: #0a0e24;
+  }
+  #test-result, #fps { display: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<div id="test-result"></div>
+<div id="fps"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
